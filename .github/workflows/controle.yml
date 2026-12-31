@@ -1,0 +1,29 @@
+name: Contrôle
+
+# À chaque push sur main et à chaque demande de fusion : vérifications du
+# projet (structure, configurations, application). Rien n'est publié ni
+# construit ici : ce workflow ne fait que vérifier. La construction du
+# .exe et de l'.apk est dans build.yml.
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: controle-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verifier:
+    name: Vérifications du projet
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm test
