@@ -4,6 +4,24 @@
 
 **La solution.** Viewer 3D est une application locale, Windows (.exe portable) et Android (.apk), qui ouvre un maximum de formats 3D directement sur l'appareil : glissez le fichier, la pièce s'affiche en vraie 3D, vous la tournez, la mesurez, l'annotez et la comparez à sa version précédente. Aucun compte, aucune installation côté Windows, et vos fichiers clients ne quittent jamais la machine.
 
+## Captures d'écran
+
+![Viewer 3D : pièce de démonstration, mesures et annotations](docs/capture-accueil.png)
+
+*La pièce s'affiche en vraie 3D, avec ses dimensions, son volume et son centre de gravité ; mesures et annotations sont à portée de clic.*
+
+![Comparaison V1 / V2 en superposition](docs/capture-comparaison.png)
+
+*Comparaison de deux versions : V1 en orange, V2 en cyan translucide, écarts chiffrés à droite.*
+
+![Atelier Esquisse : modéliser depuis un dessin 2D](docs/capture-esquisse.png)
+
+*L'atelier Esquisse : profil 2D coté, photo de croquis en fond calibrée, puis extrusion ou révolution.*
+
+<p align="center"><img src="docs/capture-mobile.png" alt="Viewer 3D sur Android" width="320"></p>
+
+*La même application sur Android, au doigt.*
+
 ## Ce que vous pouvez faire
 
 | Besoin | Dans Viewer 3D |
