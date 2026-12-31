@@ -4,7 +4,10 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="dark" />
-<link rel="icon" href="data:," />
+<link rel="icon" href="icone-192.png" />
+<link rel="manifest" href="manifest.webmanifest" />
+<meta name="theme-color" content="#0c0f13" />
+<meta name="description" content="Viewer 3D : ouvrir, mesurer, annoter, analyser et comparer des modèles 3D, 100 % local." />
 <title>Viewer 3D</title>
 <style>
   :root{
@@ -10813,6 +10816,11 @@ function startViewer(){
 if (window.requestAnimationFrame)
   requestAnimationFrame(function(){ setTimeout(startViewer, 0); });
 else setTimeout(startViewer, 0);
+</script>
+<script>
+if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+  navigator.serviceWorker.register('sw.js').catch(() => {});
+}
 </script>
 </body>
 </html>
