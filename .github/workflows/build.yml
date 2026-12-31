@@ -41,9 +41,8 @@ jobs:
         with:
           distribution: temurin
           java-version: 17
-      - uses: android-actions/setup-android@v3
       - name: Accepter les licences Android SDK
-        run: yes | sdkmanager --licenses > /dev/null || true
+        run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
       - name: Installer les dépendances
         run: npm install --no-audit --no-fund
       - name: Générer le projet Android (Capacitor)
