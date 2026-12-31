@@ -92,6 +92,10 @@
 
 <br>
 
+## Version web
+
+Sans rien installer : **[jonathanmx5.github.io/viewer-3d](https://jonathanmx5.github.io/viewer-3d/)** — la même application, dans le navigateur, toujours 100 % locale pour vos fichiers. Elle s'installe aussi comme application web (PWA) et fonctionne hors ligne après la première visite.
+
 ## Installation
 
 1. Ouvrez la [dernière version](https://github.com/Jonathanmx5/viewer-3d/releases/latest).
