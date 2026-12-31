@@ -1,1 +1,40 @@
-{"author": "Jonathan Pitet", "build": {"appId": "com.jonathanpitet.viewer3d", "files": ["electron/**/*", "www/**/*", "package.json"], "portable": {"artifactName": "Viewer3D-Windows.exe"}, "productName": "Viewer 3D", "win": {"artifactName": "Viewer3D-Windows.exe", "target": "portable"}}, "dependencies": {"@capacitor/android": "^7.4.3", "@capacitor/core": "^7.4.3"}, "description": "Viewer 3D local : ouvrir, mesurer, annoter, analyser et comparer des modèles 3D (Windows et Android).", "devDependencies": {"@capacitor/cli": "^7.4.3", "electron": "^37.2.0", "electron-builder": "^26.0.12"}, "license": "UNLICENSED", "main": "electron/main.js", "name": "viewer-3d", "private": true, "scripts": {"build:win": "electron-builder --win portable", "cap:sync": "cap sync android", "start": "electron ."}, "version": "1.0.0"}
+{
+  "author": "Jonathan Pitet",
+  "build": {
+    "appId": "com.jonathanpitet.viewer3d",
+    "files": [
+      "electron/**/*",
+      "www/**/*",
+      "package.json"
+    ],
+    "portable": {
+      "artifactName": "Viewer3D-Windows.exe"
+    },
+    "productName": "Viewer 3D",
+    "win": {
+      "artifactName": "Viewer3D-Windows.exe",
+      "target": "portable"
+    }
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3"
+  },
+  "description": "Viewer 3D local : ouvrir, mesurer, annoter, analyser et comparer des modèles 3D (Windows et Android).",
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3",
+    "electron": "^37.2.0",
+    "electron-builder": "^26.0.12"
+  },
+  "license": "UNLICENSED",
+  "main": "electron/main.js",
+  "name": "viewer-3d",
+  "private": true,
+  "scripts": {
+    "build:win": "electron-builder --win portable",
+    "cap:sync": "cap sync android",
+    "start": "electron .",
+    "test": "node test/verifier.mjs"
+  },
+  "version": "1.0.1"
+}
